@@ -7,7 +7,7 @@ Author: Shahrad Alerasoul | Platform: ShahradGH Sovereign Estate (`boaesperanca-
 ## 1. Governance & Legal Compliance Engine
 
 - **Personal Identity & Provenance**: All commits must use personal git credentials (`ShahradAlerasoul <4907864+ShahradGH@users.noreply.github.com>`). Never include employer keywords, client identifiers, secrets, tokens, or non-RFC5737/non-RFC1918 IPv4 literals.
-- **Core Business Hours Compliance**: Commencing **30 November 2026**, commits and automated writes are prohibited during Monday–Friday `08:30–17:30 UK` local time.
+- **Commit & Build Hygiene**: Maintain clean commit hygiene and run full build, typecheck, and test verification before pushing to `main`.
 - **Zero-Leak Invariant**: Never leak private orchestrator endpoints, internal portal URLs, or host IPs.
 - **British English**: Author all repository documentation, commit messages, and technical prose in British English (`standardise`, `optimise`, `artefact`, `licence`).
 
